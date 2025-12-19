@@ -1,0 +1,38 @@
+{
+    "user_id_list": [
+        "8014446684"
+    ],
+    "only_crawl_original": 0,
+    "since_date": "2025-12-01",
+    "start_page": 1,
+    "page_weibo_count": 10,
+    "write_mode": [
+        "csv"
+    ],
+    "original_pic_download": 0,
+    "retweet_pic_download": 0,
+    "original_video_download": 0,
+    "retweet_video_download": 0,
+    "original_live_photo_download": 0,
+    "retweet_live_photo_download": 0,
+    "download_comment": 0,
+    "comment_max_download_count": 100,
+    "download_repost": 1,
+    "repost_max_download_count": 100,
+    "user_id_as_folder_name": 0,
+    "remove_html_tag": 1,
+    "cookie": "_T_WM=c91ad87fee56990ae921095838060d76; SCF=AsZxr9rgFxqXebHJc5nzbZrcbmWqT9n0KFg7LLhIDZ-5aNikopRC7qSWaMqExUrey9UZh9uUrqu-5o6TMCCp91g.; SUB=_2A25ERqsWDeRhGedH7lIQ9ybKyDuIHXVnPaLerDV6PUJbktANLRPjkW1NUKDnQV2LBcrM_wDOEMj53Dh78RIb1nNu; SUBP=0033WrSXqPxfM725Ws9jqgMF55529P9D9WWCkuFvCed.0RXx4ijp3Mmn5NHD95Qp1K-7eKMRSoeNWs4DqcjVi--ciKn4iKyFi--ciKLhi-iWi--NiK.Xi-2Ri--ciKnRi-zNeK.feh2N1hq0S7tt; SSOLoginState=1765989190; ALF=1768581190; MLOGIN=1; WEIBOCN_FROM=1110006030; mweibo_short_token=4f70a8afda; M_WEIBOCN_PARAMS=oid%3D5243017531230750%26luicode%3D10000011%26lfid%3D102803%26uicode%3D20000174",
+    "mysql_config": {
+        "host": "localhost",
+        "port": 3306,
+        "user": "root",
+        "password": "123456",
+        "charset": "utf8mb4"
+    },
+    "store_binary_in_sqlite": 0,
+    "mongodb_URI": "mongodb://[username:password@]host[:port][/[defaultauthdb][?options]]",
+    "post_config": {
+        "api_url": "https://api.example.com",
+        "api_token": ""
+    }
+}
